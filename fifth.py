@@ -1,0 +1,15 @@
+a=10.8
+b=int(a)
+print(b)
+a=10
+b=float(a)
+print(b)
+a="10.5"
+b=float(a)
+print(b)
+a=100
+b=str(a)
+print(b)
+a=100.78
+b=str(a)
+print(b)
